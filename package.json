@@ -1,0 +1,17 @@
+{
+  "name": "winter-pine-press",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Print holiday ornaments with three ink rollers and a tiny brass stamp.",
+  "homepage": "https://winterlabs.srv1165436.hstgr.cloud/pine-press/",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "test": "node --test projects/pine-press/rules.test.mjs",
+    "start": "python -m http.server 8090 --bind 127.0.0.1 --directory dist",
+    "e2e": "python test/flows.py pine-press"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
